@@ -8,7 +8,7 @@
 
 * 🎓 M.Sc. candidate in **Control Science and Engineering** at the **School of Astronautics, Harbin Institute of Technology (HIT)**.
 * 🔬 My research focuses on **industrial cyber-physical systems (ICPS)**, **intelligent fault diagnosis**, **false data injection attacks (FDIA)**, closed-loop monitoring, and secure/resilient fault detection.
-* 📄 Published co-author in **IEEE Transactions on Industrial Informatics (TII)** and **first author** of a manuscript submitted to **IEEE Transactions on Dependable and Secure Computing (TDSC)**.
+* 📄 Published co-author in **IEEE Transactions on Industrial Informatics (TII)** and **first author** of a manuscript prepared for submission to **IEEE Transactions on Dependable and Secure Computing (TDSC)**.
 * 🧾 Active peer reviewer with **10+ completed manuscript reviews**, including **8 verified reviews recorded on Web of Science**.
 * 🎯 Preparing PhD applications for **Fall 2027**, with interests in attack–fault discrimination, robust residual generation, physics/data-driven diagnosis, and secure industrial monitoring.
 * 🌍 From Burkina Faso, combining research in control and AI with hands-on engineering, intelligent systems, and international technical engagement.
@@ -26,11 +26,11 @@ Yuchen Jiang, **Christian E. Bamogo**, André M. H. Teixeira, Jingwei Dong, Hao 
 
 > Investigates false data injection attacks targeting industrial fault detectors, including alarm flooding, chattering alarms, alarm-frequency manipulation, and robustness-enhancement strategies.
 
-### 📝 First-Author Manuscript — Submitted to IEEE TDSC
+### 📝 First-Author Manuscript — Prepared for Submission to IEEE TDSC
 
 **Subspace-Based Fault Detection for Closed-Loop Industrial Processes: Mitigating Data-Reuse Bias by Decoupling Residual Generator Identification from Covariance Estimation**  
 **Christian E. Bamogo**, Yuchen Jiang  
-*Submitted to IEEE Transactions on Dependable and Secure Computing (TDSC), 2026*  
+*Manuscript prepared for submission to IEEE Transactions on Dependable and Secure Computing (TDSC), 2026*  
 **Role: First Author**
 
 > Studies data-reuse bias in subspace-based fault detection, residual covariance estimation, false-alarm calibration, and fault detectability in closed-loop industrial processes.
@@ -139,7 +139,7 @@ Active in HIT's international student community through cultural exchange, volun
 * **GitHub Foundations** — Proctored Exam Certified
 * **Web & Mobile Development** — Amonak (2023)
 * **Graphic Design** — AESAT (2023)
-* **IELTS** — Band 6.5 (2021)
+* **English-medium graduate study at Harbin Institute of Technology (HIT)**
 
 ---
 
