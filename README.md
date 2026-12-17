@@ -1,89 +1,127 @@
-# Christian E. Bamogo
+![Profile Animation](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&animation=twinkling&fontAlignY=35&text=Christian%20BAMOGO&descAlignY=55&desc=Student-Researcher%20(HIT%20Lab)%20|%20Cyber-Physical%20Systems%20Safety%20|%20Intelligent%20Control%20|%20AI-driven%20Solutions&fontSize=60&fontColor=fff&descSize=16)
 
-**M.Sc. Candidate in Control Science and Engineering · Harbin Institute of Technology (HIT)**  
-**Research:** Industrial Cyber-Physical Systems · Intelligent Fault Diagnosis · False Data Injection Attacks · Secure & Resilient Monitoring
-
-I am a student-researcher at the School of Astronautics, Harbin Institute of Technology, working on the intersection of **control systems, industrial fault diagnosis, machine learning, and cyber-physical security**.
-
-My current research studies how cyberattacks can manipulate industrial fault-monitoring systems and how monitoring architectures can be made more reliable, attack-resilient, and interpretable. I am preparing for **PhD study beginning in 2027**, with particular interest in attack–fault discrimination, robust residual generation, physics-informed/data-driven diagnosis, and secure industrial CPS.
-
-## Research Highlights
-
-### False Data Injection Attacks on Industrial Fault Detectors
-
-**Published in IEEE Transactions on Industrial Informatics (2026)**
-
-**A Novel False Data Injection Attack Threat Model Targeting Industrial Fault Detectors and Corresponding Countermeasures**  
-Yuchen Jiang, **Christian E. Bamogo**, André M. H. Teixeira, Jingwei Dong, Hao Wang, Ming Liu, Hao Luo
-
-- Developed and evaluated FDIA strategies targeting the **fault-diagnosis layer** of industrial CPS.
-- Studied attack-induced false alarms and detector manipulation using the **Tennessee Eastman Process** benchmark.
-- Evaluated lightweight countermeasures for improving monitoring robustness.
-
-🔗 [Research code and reproducibility repository](https://github.com/ChrislyTech/fdia-alarm-defense)
-
-### Current Research
-
-I am currently working on closed-loop fault monitoring and detectability, including:
-
-- reference-selection bias and false-alarm calibration;
-- robust residual generation for nonlinear systems;
-- attack–fault discrimination;
-- data-driven and physics-aware industrial monitoring;
-- few-shot / zero-shot fault diagnosis as a future research direction.
-
-## Selected Projects
-
-### Industrial CPS & Control
-
-- **[FDIA Alarm Defense](https://github.com/ChrislyTech/fdia-alarm-defense)** — implementation and experiments associated with our IEEE TII work on attacks against industrial fault detectors.
-- **Deep Reinforcement Learning for Residual Generation** — ongoing research toward nonlinear residual generation and improved detectability in closed-loop monitoring.
-
-### Engineering & Applied AI
-
-- **[LED Driver Flicker vs. Bulk Capacitance](https://github.com/ChrislyTech/led-driver-flicker-capacitance)** — reproducible analysis of IEEE 1789 flicker constraints for off-line LED-driver design.
-- **YOLO + DCT Watermarking** — computer-vision and signal-processing project for visual authentication and tamper resilience.
-- **IoT & Mobile Systems** — projects including smart parking, wireless lighting control, and Flutter-based applications.
-
-## Technical Background
-
-| Area | Tools / Methods |
-|---|---|
-| **Control & Monitoring** | Fault Detection and Diagnosis, Statistical Process Monitoring, System Identification, Secure Control |
-| **Machine Learning** | Deep Learning, Autoencoders, CNNs, Reinforcement Learning |
-| **Programming** | Python, MATLAB, C/C++, Dart |
-| **Scientific Computing** | PyTorch, TensorFlow, NumPy, OpenCV, MATLAB/Simulink |
-| **Signal Processing** | FFT/DCT, filtering, feature extraction |
-| **Development** | Git/GitHub, Flutter, Google Colab |
-
-## Education
-
-**M.Eng. / M.Sc. Candidate — Control Science and Engineering**  
-School of Astronautics, **Harbin Institute of Technology (HIT)**, China  
-Expected graduation: **2027**
-
-Research focus: intelligent fault diagnosis and security of industrial cyber-physical systems.
-
-**Bachelor's — Electrical Engineering, Automation and Industrial Computing**  
-Higher Institute of Technological Studies of Mahdia (ISET Mahdia), Tunisia
-
-## Selected Academic Recognition
-
-- Advanced International Students Award, Harbin Institute of Technology, 2025–2026
-- Outstanding Participant Award, HIT School of Astronautics International Summer School, 2026
-- High-End Equipment and Intelligent Manufacturing International Summer Program, HIT, 2025
-- Intelligent Electrification for Prospective Future International Summer Program, HIT, 2026
-
-## Research Interests
-
-`Industrial Cyber-Physical Systems` · `Fault Diagnosis` · `FDIA` · `Secure Monitoring` · `Attack–Fault Discrimination` · `Resilient Control` · `Industrial AI`
-
-## Contact
-
-- **Email:** [christianbamogo7@gmail.com](mailto:christianbamogo7@gmail.com)
-- **LinkedIn:** [christianbamogo](https://linkedin.com/in/christianbamogo)
-- **GitHub:** [@ChrislyTech](https://github.com/ChrislyTech)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=600&center=true&vCenter=false&width=870&lines=%E2%9C%85Cyber-Physical+Systems+Security%E2%9C%85;+%F0%9F%A7%A0AI-driven+Solutions%F0%9F%A4%96;⚙️Fault+Diagnosis+%7C+Attack+Detection%F0%9F%9A%A8;+%F0%9F%92%BBWeb+%26+Mobile+Apps+Developer%F0%9F%93%B1;🎓PhD-bound+%7C+Fall+2027)](https://git.io/typing-svg)
 
 ---
 
-*Open to research collaboration in industrial CPS security, intelligent fault diagnosis, and resilient monitoring.*
+# 📚 About Me
+
+* 💻 Control Systems Engineer and AI researcher specializing in **intelligent fault diagnosis** and **security of Cyber-Physical Systems**, currently completing my Master's at Harbin Institute of Technology (HIT).
+* 🔬 Co-authored research under **Prof. Yuchen Jiang** (**IEEE TII, Q1 SCIE, IF 9.8, 2026**), where I led the implementation and initial technical drafting — exposing and defending against attacks on industrial fault detectors.
+* 🎯 Preparing PhD applications for **Fall 2027** — open to collaboration on CPS security, fault diagnosis, and applied AI.
+* 👯 Open for collaborations on **open-source projects** related to **CPS Security**, **AI-driven Control**, and **Applied Deep Learning**.
+* 🌍 From Burkina Faso, building and shipping projects across control systems, computer vision, and mobile development.
+
+---
+
+# 👩‍💻 Research & Academic Projects
+
+### 🧠 Cyber-Physical Systems & Fault Diagnosis
+
+* 🔗 **[FDIA Alarm Defense — False Data Injection Attacks on Industrial Fault Detectors](https://github.com/ChrislyTech/fdia-alarm-defense)** – Full implementation of our published research (co-authored with **Prof. Yuchen Jiang et al.**, in which I led the implementation and initial drafting): a novel FDIA threat model against DAE-PCA fault detectors, featuring a chattering-alarm attack scheme and countermeasures via threshold adaptation. Validated on the Tennessee Eastman Process benchmark.
+  **📄 Published: IEEE Transactions on Industrial Informatics (IEEE TII) — Q1 SCIE, Impact Factor 9.8, IEEE Industrial Electronics Society, 2026**
+
+* 🔗 **Chapter 3 — Deep Reinforcement Learning for Residual Generation** *(in progress)* – Ongoing extension of my thesis toward DRL-based nonlinear residual generators for fault detection, building on the RL-inspired linear framework from our co-authored Chapter 2 work (Jiang et al., IEEE TII 2026). Repo coming as the research matures.
+
+### ⚡ Power Electronics & Lighting Systems
+
+* 🔗 **[LED Driver Flicker vs Bulk Capacitance](https://github.com/ChrislyTech/led-driver-flicker-capacitance)** – Reproducible analysis showing that IEEE 1789-2015 flicker limits, not electrical constraints, set the lower bound on the bulk capacitor of off-line LED drivers. Applying the design equations to a standard 70 W example, meeting the low-risk boundary requires 1.8× the capacitance and the no-observable-effect level 4.2×. Every number quoted is printed by the script, so the whole analysis is verifiable in one command. *Course report, Introduction to LED Lighting (Prof. J. M. Alonso Alvarez, Universidad de Oviedo).*
+
+### 🧩 Computer Vision | Digital Signal Processing & Visual Security
+
+* 🔗 **YOLO + DCT Watermarking for Visual Security** – Integration of **YOLO object detection** with **DCT-based [watermarking](https://drive.google.com/file/d/1OEZ--UEvMEsmrIiRx_4BSIs3R6EEGeO0/view?usp=drivesdk)** to ensure image authenticity and resilience against tampering. [Read the Report](https://drive.google.com/file/d/1wXE65ff72Pea1BY1QGjC8-Tjv2hJGXvC/view?usp=drivesdk)
+
+### 📱 Side Projects (Mobile & IoT)
+
+* 🔗 **[ParkMeter (IoT-based Smart Parking System)](https://www.facebook.com/share/v/19yFMbb3aN/)** – Design and implementation of a smart parking-meter prototype for public parking management. [Images](https://www.facebook.com/share/p/1BSr5bv9hf/)
+* 🔗 **[Wireless Light Control (IoT-based)](https://drive.google.com/file/d/17vIQaCNi_2URb_7_PmtP1b1yVnx9hCQb/view?usp=drive_link)** – Hardware design ([electronics & PCB](https://drive.google.com/file/d/1RtUguP8XBYq1lGPSy88pb2HbCqwVKLnT/view?usp=drivesdk)) and mobile interface for real-time lighting control via Bluetooth and Wi-Fi.
+* 🔗 **[Bible Study System for Virtual Church](https://drive.google.com/file/d/1jP09BWrZcsYlf0fl-xC6AJtInWRq7fNl/view?usp=drivesdk)** – Interactive faith-based learning app featuring quizzes and real-time session synchronization, built in Flutter.
+
+---
+
+# ⚙️ Technical Skills
+
+| Domain | Skills |
+| :--- | :--- |
+| **Programming** | **Python**, MATLAB, C/C++, Flutter, Dart, HTML/CSS |
+| **AI & ML** | Deep Learning, YOLO, CNN, **Fault Diagnosis**, TensorFlow, PyTorch, Reinforcement Learning |
+| **Control Systems** | System Identification, PID, Adaptive Control, **Secure Control Systems** |
+| **Signal Processing** | **FFT/DCT**, Filtering, Feature Extraction |
+| **Tools/Environments** | OpenCV, Simulink, Git, Google Colab |
+
+---
+
+# 🎓 Education & Honors
+
+### Master Studies
+* **Master of Engineering in Control Science and Engineering**
+    * **📍 [Harbin Institute of Technology (HIT) | 🌐 official website](https://en.hit.edu.cn/main.htm)**, China.
+    * *School of Astronautics*, Department of Control Science and Engineering.
+    * *Specialization:* Intelligent Fault Diagnosis and Secure Control Systems (**DIDC Lab**).
+
+### Undergraduate Studies
+* **Bachelor of Electrical Engineering – Automation and Industrial Computing**
+    * **📍 [Higher Institute of Technological Studies (ISET Mahdia) | 🌐 official website](https://isetma.rnu.tn/)**, Tunisia.
+
+### High School
+* **Scientific Baccalaureate**
+    * **📍 [Lycée Scientifique National de Bobo (LSNB) | 🌐 official website LSNO](http://www.lsno-bf.org)**, Burkina Faso.
+
+---
+
+# 🏆 Awards & Recognition
+
+### Academic Excellence
+* 🥇 **[Outstanding Participant Award](https://drive.google.com/file/d/1UVYtQgqnv1cVqREZZmNeI93UowrpcdnZ/view?usp=drive_link)** — International Summer School, School of Astronautics, HIT *(June 2026)* — "Exploring Tiangong, Pursuing Aerospace Dreams"
+* 🎓 **[High-End Equipment and Intelligent Manufacturing](https://drive.google.com/file/d/12jWPzYz6nO5KgHR6RsQ3reEYVtByS8U6/view?usp=drive_link)** — International Summer Program, HIT *(July 2025)*
+* 🎓 **Intelligent Electrification for Prospective Future** — International Summer Program, HIT *(July 2026, certificate pending)*
+
+### Leadership & Campus Engagement
+Active in HIT's international student community — [booth leadership](https://drive.google.com/file/d/1S5m10XjA9kPwiKSk0dQGFGHfu5xIcrdV/view?usp=drive_link) at the International Cultural Carnival, [volunteer](https://drive.google.com/file/d/1MluhHY51zHLjYWCTAyZPD9ZPusHLUr7p/view?usp=drive_link) roles at the Mental Health Cultural Festival and [Track & Field Games](https://drive.google.com/file/d/1b7zgRQaui35GZDIRblypHAdqUd7vOCvj/view?usp=drive_link), plus [participation](https://drive.google.com/file/d/1-qC77naAU4X8gP6GteoQvOjOO_rwHQpd/view?usp=drive_link) and [cultural performance recognition](https://drive.google.com/file/d/1Ney0PfIgZmhG8WGkJUtsE-rbn16eoztd/view?usp=drive_link) at the International Cultural Carnival of Harbin Institute of Technology (2025).
+
+---
+
+# 📜 Certifications
+* **Google Advanced Data Analytics Specialization** – Coursera (2024)
+* **GitHub Foundations** – Proctored Exam Certified (Basic–Intermediate)
+* **Web & Mobile Development** – Amonak (2023)
+* **Graphic Design** – AESAT (2023)
+* **IELTS** – Band 6.5 (2021)
+
+---
+
+<!-- Stats & Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ChrislyTech&color=0e76a8&style=flat-square" alt="visitor badge" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Open_to-Collaboration-brightgreen?style=for-the-badge&logo=github" alt="open to collaboration" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChrislyTech&layout=compact&theme=radical&langs_count=6" alt="Top Languages" />
+  </a>
+</p>
+
+---
+
+# 🤳 Connect with Me
+
+<p align="center">
+  <a href="mailto:christianbamogo7@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/>
+  </a>
+  &nbsp;
+  <a href="https://linkedin.com/in/christianbamogo">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+  </a>
+  &nbsp;
+  <a href="https://www.kaggle.com/christianelysebamogo">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle Badge"/>
+  </a>
+</p>
+
+<!---
+ChrislyTech/ChrislyTech is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+You can click the Preview link to take a look at your changes.
+--->
