@@ -51,7 +51,9 @@ The gallery documents both sides of my involvement:
 
 ## 🎥 Short Clip
 
-A short video from the IUCAI-S activities is also part of this showcase and documents the practical environment and demonstrations.
+A short video from the IUCAI-S activities documents the practical environment, intelligent-vehicle setup, and demonstrations.
+
+▶️ **[Watch the IUCAI-S short clip on Google Drive](https://drive.google.com/file/d/1eQwu4ptve1p5yb_vm3snHg7YPajkafJf/view?usp=drive_link)**
 
 ---
 
