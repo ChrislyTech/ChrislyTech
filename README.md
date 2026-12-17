@@ -65,6 +65,10 @@ Yuchen Jiang, **Christian E. Bamogo**, André M. H. Teixeira, Jingwei Dong, Hao 
 
 * 🔗 **YOLO + DCT Watermarking for Visual Security** — Integration of **YOLO object detection** with **DCT-based [watermarking](https://drive.google.com/file/d/1OEZ--UEvMEsmrIiRx_4BSIs3R6EEGeO0/view?usp=drivesdk)** for image authentication and tamper resilience. [Read the Report](https://drive.google.com/file/d/1wXE65ff72Pea1BY1QGjC8-Tjv2hJGXvC/view?usp=drivesdk)
 
+### 🌱 Applied AI & Innovation
+
+* 🔗 **[BioChain AI – Burkina](BioChain-AI-Burkina.md)** — Applied-AI concept for biomass logistics, rural energy access, traceability, and circular-economy coordination in Burkina Faso. Explores AI-assisted routing, biomass estimation, low-connectivity interfaces, and intelligent monitoring.
+
 ### 📱 Mobile, IoT & Applied Engineering
 
 * 🔗 **[ParkMeter — IoT Smart Parking System](https://www.facebook.com/share/v/19yFMbb3aN/)** — Smart parking-meter prototype for public parking management. [Images](https://www.facebook.com/share/p/1BSr5bv9hf/)
