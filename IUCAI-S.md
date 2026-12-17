@@ -39,25 +39,29 @@ My primary academic research remains focused on **industrial cyber-physical syst
 
 ## 📸 Media Gallery
 
-### Activity Vlog — Main Video
+### 🎬 Main Video — Thai Student Exchange Vlog
 
-<a href="https://drive.google.com/file/d/13OALhfp-7r3_-7VP__WM4bzVHHfAlGQo/view?usp=drive_link">
-  <img src="https://drive.google.com/thumbnail?id=13OALhfp-7r3_-7VP__WM4bzVHHfAlGQo&sz=w1200" alt="IUCAI-S Activity Vlog Preview" width="100%">
+[![VIDEO — CLICK TO PLAY](https://img.shields.io/badge/%E2%96%B6%20VIDEO-CLICK%20TO%20PLAY-red?style=for-the-badge)](https://drive.google.com/file/d/1b5AMW9U-M5nYWdCFfKLlRpEaGWiCdJ6E/view?usp=drive_link)
+
+<a href="https://drive.google.com/file/d/1b5AMW9U-M5nYWdCFfKLlRpEaGWiCdJ6E/view?usp=drive_link">
+  <img src="https://drive.google.com/thumbnail?id=1b5AMW9U-M5nYWdCFfKLlRpEaGWiCdJ6E&sz=w1200" alt="IUCAI-S Thai Student Exchange Vlog — click to play" width="100%">
 </a>
 
-**UICAI-S Vlog** — a short visual recap of the activity, including the technical environment, Curling AI platform, international exchange, and demonstrations.
+**IUCAI-S Thai Vlog** — the main visual recap of the international exchange activity with visiting Thai students at HIT, including the Curling AI environment, technical demonstrations, and interaction with participants.
 
-▶️ **[Play the main activity vlog](https://drive.google.com/file/d/13OALhfp-7r3_-7VP__WM4bzVHHfAlGQo/view?usp=drive_link)**
+▶️ **[PLAY MAIN VIDEO → IUCAI-S Thai Vlog](https://drive.google.com/file/d/1b5AMW9U-M5nYWdCFfKLlRpEaGWiCdJ6E/view?usp=drive_link)**
 
-### Additional Activity Clip
+### 🎥 Additional Technical Clip
+
+[![VIDEO — CLICK TO PLAY](https://img.shields.io/badge/%E2%96%B6%20VIDEO-CLICK%20TO%20PLAY-blue?style=for-the-badge)](https://drive.google.com/file/d/1eQwu4ptve1p5yb_vm3snHg7YPajkafJf/view?usp=drive_link)
 
 <a href="https://drive.google.com/file/d/1eQwu4ptve1p5yb_vm3snHg7YPajkafJf/view?usp=drive_link">
-  <img src="https://drive.google.com/thumbnail?id=1eQwu4ptve1p5yb_vm3snHg7YPajkafJf&sz=w1000" alt="IUCAI-S Additional Activity Clip Preview" width="70%">
+  <img src="https://drive.google.com/thumbnail?id=1eQwu4ptve1p5yb_vm3snHg7YPajkafJf&sz=w1000" alt="IUCAI-S additional technical clip — click to play" width="70%">
 </a>
 
-This supplementary clip provides an additional look at the practical setup and demonstrations.
+This supplementary clip provides an additional look at the practical setup and intelligent-vehicle demonstrations.
 
-▶️ **[Watch the additional clip](https://drive.google.com/file/d/1eQwu4ptve1p5yb_vm3snHg7YPajkafJf/view?usp=drive_link)**
+▶️ **[PLAY ADDITIONAL CLIP](https://drive.google.com/file/d/1eQwu4ptve1p5yb_vm3snHg7YPajkafJf/view?usp=drive_link)**
 
 > GitHub README pages do not provide a reliable native embedded player for Google Drive MP4 files. The preview images are displayed directly here; clicking a preview opens the corresponding public video.
 
