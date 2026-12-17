@@ -88,14 +88,15 @@ Yuchen Jiang, **Christian E. Bamogo**, André M. H. Teixeira, Jingwei Dong, Hao 
 
 # 🌍 Leadership & International Technical Engagement
 
-### 🤖 International University Curling AI Society (IUCAI-S)
+### 🤖 [International University Curling AI Society (IUCAI-S)](IUCAI-S.md)
 
 **External Publicity & International Cooperation Lead**
 
-* Responsible for **external publicity and international cooperation** activities within IUCAI-S.
-* Served as a **speaker** during an international exchange visit involving Thai students at HIT, introducing the Curling AI initiative and supporting technical and cultural exchange.
-* Participated in hands-on work around the **Curling AI intelligent vehicle platform**, including technical demonstrations and experimental activities.
-* Contribute to connecting technical activities, AI education, and international student collaboration.
+* Lead external publicity and international cooperation activities within IUCAI-S.
+* Served as a **speaker** during an exchange visit involving Thai students at HIT.
+* Participate in hands-on work around the **Curling AI intelligent-vehicle platform**, technical demonstrations, and collaborative experimentation.
+
+🔗 **[View the IUCAI-S showcase — role, technical work, exchange activities & media →](IUCAI-S.md)**
 
 ---
 
