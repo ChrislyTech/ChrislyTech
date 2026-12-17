@@ -61,6 +61,25 @@ This supplementary clip provides an additional look at the practical setup and d
 
 > GitHub README pages do not provide a reliable native embedded player for Google Drive MP4 files. The preview images are displayed directly here; clicking a preview opens the corresponding public video.
 
+### Photo Gallery
+
+<table>
+  <tr>
+    <td><img src="media/iucai/photo-1.webp" alt="IUCAI-S activity photo 1" width="100%"></td>
+    <td><img src="media/iucai/photo-2.webp" alt="IUCAI-S activity photo 2" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="media/iucai/photo-3.webp" alt="IUCAI-S activity photo 3" width="100%"></td>
+    <td><img src="media/iucai/photo-4.webp" alt="IUCAI-S activity photo 4" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="media/iucai/photo-5.webp" alt="IUCAI-S activity photo 5" width="100%"></td>
+    <td><img src="media/iucai/photo-6.webp" alt="IUCAI-S activity photo 6" width="100%"></td>
+  </tr>
+</table>
+
+*Highlights from technical work, intelligent-vehicle demonstrations, and the international exchange activity with visiting Thai students at HIT.*
+
 ---
 
 [← Back to my GitHub profile](https://github.com/ChrislyTech)
