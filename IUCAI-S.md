@@ -39,21 +39,27 @@ My primary academic research remains focused on **industrial cyber-physical syst
 
 ## 📸 Media Gallery
 
-The gallery documents both sides of my involvement:
+### Activity Vlog — Main Video
 
-- **Technical work** — experimentation with the Curling AI vehicles and computing setup.
-- **International cooperation** — speaking and demonstrations during the Thai student visit to HIT.
-- **Hands-on demonstrations** — students interacting with the intelligent vehicles during the exchange activity.
+<a href="https://drive.google.com/file/d/13OALhfp-7r3_-7VP__WM4bzVHHfAlGQo/view?usp=drive_link">
+  <img src="https://drive.google.com/thumbnail?id=13OALhfp-7r3_-7VP__WM4bzVHHfAlGQo&sz=w1200" alt="IUCAI-S Activity Vlog Preview" width="100%">
+</a>
 
-> Media files from these activities are maintained as part of this profile showcase.
+**UICAI-S Vlog** — a short visual recap of the activity, including the technical environment, Curling AI platform, international exchange, and demonstrations.
 
----
+▶️ **[Play the main activity vlog](https://drive.google.com/file/d/13OALhfp-7r3_-7VP__WM4bzVHHfAlGQo/view?usp=drive_link)**
 
-## 🎥 Short Clip
+### Additional Activity Clip
 
-A short video from the IUCAI-S activities documents the practical environment, intelligent-vehicle setup, and demonstrations.
+<a href="https://drive.google.com/file/d/1eQwu4ptve1p5yb_vm3snHg7YPajkafJf/view?usp=drive_link">
+  <img src="https://drive.google.com/thumbnail?id=1eQwu4ptve1p5yb_vm3snHg7YPajkafJf&sz=w1000" alt="IUCAI-S Additional Activity Clip Preview" width="70%">
+</a>
 
-▶️ **[Watch the IUCAI-S short clip on Google Drive](https://drive.google.com/file/d/1eQwu4ptve1p5yb_vm3snHg7YPajkafJf/view?usp=drive_link)**
+This supplementary clip provides an additional look at the practical setup and demonstrations.
+
+▶️ **[Watch the additional clip](https://drive.google.com/file/d/1eQwu4ptve1p5yb_vm3snHg7YPajkafJf/view?usp=drive_link)**
+
+> GitHub README pages do not provide a reliable native embedded player for Google Drive MP4 files. The preview images are displayed directly here; clicking a preview opens the corresponding public video.
 
 ---
 
