@@ -41,29 +41,13 @@ My primary academic research remains focused on **industrial cyber-physical syst
 
 ### 🎬 Main Video — Thai Student Exchange Vlog
 
-[![VIDEO — CLICK TO PLAY](https://img.shields.io/badge/%E2%96%B6%20VIDEO-CLICK%20TO%20PLAY-red?style=for-the-badge)](https://drive.google.com/file/d/1b5AMW9U-M5nYWdCFfKLlRpEaGWiCdJ6E/view?usp=drive_link)
+<p>
+  <a href="https://drive.google.com/file/d/1b5AMW9U-M5nYWdCFfKLlRpEaGWiCdJ6E/view?usp=drive_link">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20PLAY-IUCAI--S%20THAI%20VLOG-red?style=for-the-badge" alt="Play IUCAI-S Thai Vlog">
+  </a>
+</p>
 
-<a href="https://drive.google.com/file/d/1b5AMW9U-M5nYWdCFfKLlRpEaGWiCdJ6E/view?usp=drive_link">
-  <img src="https://drive.google.com/thumbnail?id=1b5AMW9U-M5nYWdCFfKLlRpEaGWiCdJ6E&sz=w1200" alt="IUCAI-S Thai Student Exchange Vlog — click to play" width="100%">
-</a>
-
-**IUCAI-S Thai Vlog** — the main visual recap of the international exchange activity with visiting Thai students at HIT, including the Curling AI environment, technical demonstrations, and interaction with participants.
-
-▶️ **[PLAY MAIN VIDEO → IUCAI-S Thai Vlog](https://drive.google.com/file/d/1b5AMW9U-M5nYWdCFfKLlRpEaGWiCdJ6E/view?usp=drive_link)**
-
-### 🎥 Additional Technical Clip
-
-[![VIDEO — CLICK TO PLAY](https://img.shields.io/badge/%E2%96%B6%20VIDEO-CLICK%20TO%20PLAY-blue?style=for-the-badge)](https://drive.google.com/file/d/1eQwu4ptve1p5yb_vm3snHg7YPajkafJf/view?usp=drive_link)
-
-<a href="https://drive.google.com/file/d/1eQwu4ptve1p5yb_vm3snHg7YPajkafJf/view?usp=drive_link">
-  <img src="https://drive.google.com/thumbnail?id=1eQwu4ptve1p5yb_vm3snHg7YPajkafJf&sz=w1000" alt="IUCAI-S additional technical clip — click to play" width="70%">
-</a>
-
-This supplementary clip provides an additional look at the practical setup and intelligent-vehicle demonstrations.
-
-▶️ **[PLAY ADDITIONAL CLIP](https://drive.google.com/file/d/1eQwu4ptve1p5yb_vm3snHg7YPajkafJf/view?usp=drive_link)**
-
-> GitHub README pages do not provide a reliable native embedded player for Google Drive MP4 files. The preview images are displayed directly here; clicking a preview opens the corresponding public video.
+**IUCAI-S Thai Vlog** — main visual recap of the international exchange activity with visiting Thai students at HIT, including the Curling AI environment, technical demonstrations, and interaction with participants.
 
 ### Photo Gallery
 
@@ -83,6 +67,18 @@ This supplementary clip provides an additional look at the practical setup and i
 </table>
 
 *Highlights from technical work, intelligent-vehicle demonstrations, and the international exchange activity with visiting Thai students at HIT.*
+
+### 🎥 Additional Technical Clip
+
+<p>
+  <a href="https://drive.google.com/file/d/1eQwu4ptve1p5yb_vm3snHg7YPajkafJf/view?usp=drive_link">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20PLAY-ADDITIONAL%20TECHNICAL%20CLIP-blue?style=for-the-badge" alt="Play additional IUCAI-S technical clip">
+  </a>
+</p>
+
+This supplementary clip provides an additional look at the practical setup and intelligent-vehicle demonstrations.
+
+> GitHub README pages do not provide a reliable native embedded player for Google Drive MP4 files, so the videos are presented as compact play buttons while the photo gallery remains directly visible.
 
 ---
 
